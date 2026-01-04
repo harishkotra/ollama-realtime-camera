@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmolVLM Real-time Object Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>SmolVLM Real-time Camera</h1>
+
+        <div class="video-wrapper">
+            <video id="webcam" autoplay playsinline></video>
+            <canvas id="captureCanvas" style="display: none;"></canvas>
+        </div>
+
+        <div class="controls">
+            <input type="text" id="promptInput" value="Describe this image briefly." placeholder="Enter prompt...">
+            <select id="modelSelect">
+                <option value="" disabled selected>Loading models...</option>
+            </select>
+            <button id="startBtn">Start</button>
+            <button id="stopBtn" disabled>Stop</button>
+        </div>
+
+        <div class="output-section">
+            <h3>Model Output:</h3>
+            <div id="resultText">Waiting to start...</div>
+            <div id="latency"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

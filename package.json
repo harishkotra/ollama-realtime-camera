@@ -1,0 +1,13 @@
+{
+  "name": "ollama-realtime-camera",
+  "version": "1.0.0",
+  "description": "Real-time object detection with SmolVLM and Ollama",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ollama": "^0.5.0"
+  }
+}
